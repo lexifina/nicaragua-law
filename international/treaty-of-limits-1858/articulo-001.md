@@ -1,0 +1,3 @@
+# Artículo I
+
+La República de Nicaragua y la República de Costa Rica declaran en los términos más expresos y solemnes: que si por un momento llegaron a disponerse para combatir entre si por diferencias de limites y por razones que cada una de las Altas Partes contratantes considero legales y de honor, hoy, después de repetidas pruebas de buena inteligencia, de principios pacíficos y de verdadera confraternidad, quieren y se comprometen formalmente a procurar que la paz felizmente restablecida, se consolide cada día mas y mas entre ambos Gobiernos y entre ambos pueblos, no solamente para el bien y provecho de Nicaragua y Costa Rica, sino para la ventura y prosperidad que en cierta manera redunda en beneficio de nuestras hermanas las demás Repúblicas de Centro América.

@@ -1,0 +1,3 @@
+# Artículo VIII
+
+Si los contratos de canalización o de tránsito celebrados antes de tener el Gobierno de Nicaragua conocimiento de este convenio, llegaren a quedar insubsistentes por cualquiera causa, Nicaragua se compromete a no concluir otro sobre los expresados objetos, sin oír antes la opinión del Gobierno de Costa Rica acerca de los inconvenientes que el negocio pueda tener para los dos países, con tal que esta opinión se emita dentro de treinta días después de recibida la consulta, caso que el de Nicaragua manifieste ser urgente la resolución; y no dañándose en el negocio los derechos naturales de Costa Rica, este voto solo será consultivo.
