@@ -1,0 +1,5 @@
+TRATADO DE LIMITES ENTRE NICARAGUA Y COSTA RICA CELEBRADO EL 15 DE ABRIL DE 1858
+
+Máximo Jerez, Ministro Plenipotenciario del Gobierno de la República de Nicaragua y José María Canas, Ministro Plenipotenciario del Gobierno de la República de Costa Rica, encargados por nuestros comitentes de celebrar un tratado de limites de ambas Repúblicas, que ponga a termino a las diferencias que han retardado la mejor y mas perfecta inteligencia y armonía que deben reinar entre ellas para su común seguridad y engrandecimiento: Habiendo verificado el canje de nuestros respectivos poderes bajo el examen que de ellos hizo el Honorable señor don Pedro R. Negrete, Ministro Plenipotenciario del Gobierno de la República de El Salvador en ejercicio de las nobles funciones de mediador fraternal en estas negociaciones, quien los encontró en buena y debida forma, de la misma manera que por nuestra parte fueron hallados bastantes los que exhibió el mismo señor Ministro: discutidos con el detenimiento necesario los puntos convenientes con la asistencia y auxilio del Representante de El Salvador, hemos convenido y celebrado el siguiente:
+
+TRATADO DE LIMITES ENTRE NICARAGUA Y COSTA RICA
