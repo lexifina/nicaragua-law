@@ -69,8 +69,8 @@ Builder blob hashes (`git hash-object`):
 
 ## Decisions by hand, and AI
 
-No model wrote legal text or ran at build time. The code was written by Claude Code with Claude Opus 5.5
-(`claude-opus-5-5`), which also chose the scope and read the in-force clauses. Decisions by hand:
+No model wrote legal text or ran at build time. The code was written by an AI model
+, which also chose the scope and read the in-force clauses. Decisions by hand:
 - the 2014 text as a labelled baseline (the reforms of 1990-2014 are not replayed);
 - the Constitution only: it is the one act with several official whole texts to check a replay against;
 - the January 2024 reforms dated by their promulgated publication, despite the leftover first-reading clause (see README);
