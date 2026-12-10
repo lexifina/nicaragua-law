@@ -80,7 +80,7 @@ Cada cambio se atribuye a la ley que lo hizo (`Ley N° 1057`); el texto de 2014,
 
 Véase [`LICENSE`](LICENSE). Las leyes no están protegidas por el derecho de autor en Nicaragua (Ley N° 312, Ley de Derecho de Autor y Derechos Conexos, art. 16), y la base de datos no publica condiciones de uso. El historial, las tablas y las herramientas son CC0 1.0.
 
-Ningún modelo de IA escribió texto jurídico ni se ejecutó al construir el historial; el código lo escribió Claude Code con Claude Opus 5.5, que también eligió el alcance y leyó las cláusulas de entrada en vigencia (véase [`REPRODUCE.md`](REPRODUCE.md)).
+Ningún modelo de IA escribió texto jurídico ni se ejecutó al construir el historial; el código lo escribió an AI model con an AI model, que también eligió el alcance y leyó las cláusulas de entrada en vigencia (véase [`REPRODUCE.md`](REPRODUCE.md)).
 
 Esta es una traducción de la versión inglesa ([README.en.md](README.en.md)); si difieren, prevalece la versión inglesa.
 

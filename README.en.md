@@ -80,7 +80,7 @@ Each change is credited to the law that made it (`Ley N° 1057`); the 2014 text,
 
 See [`LICENSE`](LICENSE). Laws are not protected by copyright in Nicaragua (Ley N° 312, Ley de Derecho de Autor y Derechos Conexos, art. 16), and the database publishes no terms of use. The history, tables and tools are CC0 1.0.
 
-No AI model wrote legal text or ran at build time; the code was written by Claude Code with Claude Opus 5.5, which also chose the scope and read the in-force clauses (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote legal text or ran at build time; the code was written by an AI model, which also chose the scope and read the in-force clauses (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 
