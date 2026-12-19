@@ -6,12 +6,15 @@
 Each commit carries the day its text took effect in an `In-force:` trailer. The text in force on a day is the last commit
 on or before it, read by that trailer (not by commit time, so the reader's time zone does not matter). Article numbers
 are those of the text in force that day: Ley N° 1234 renumbered the articles on 18 February 2025. All files are read
-through one `git cat-file --batch`. Standard library only.
+through one `git cat-file --batch`. A later `Redates: <commit> <day>` line by Lexifina gives the day of a commit
+whose own trailer git does not read (tools/corrections_reader.py). Standard library only.
 """
 import datetime as dt
 import re
 import subprocess
 import sys
+
+import corrections_reader as cr
 
 
 def git(*args: str) -> str:
@@ -20,9 +23,11 @@ def git(*args: str) -> str:
 
 def commit_on(day: str, folder: str) -> str:
     out = git('log', '--no-merges', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)', 'main', '--', folder)
+    skip = cr.skip()
     for line in out.splitlines():
         h, _, d = line.partition('\t')
-        if d.strip() and d.strip() <= day:
+        d = cr.day_of(h, d.strip())
+        if h not in skip and d and d <= day:
             return h
     return ''
 
